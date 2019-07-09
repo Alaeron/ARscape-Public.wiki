@@ -1,3 +1,5 @@
+
+This is a constantly updated list of features. The following is for the ARscape 0.2.4 release
 * Live video feed from webcam source
 * Custom perspective selection using mouse click/drag on right view window (render-space controls)
 * Multiple colors detection 
