@@ -1,3 +1,5 @@
+Note- This is the walkthrough, for the full Getting Started guide (this with images) download the PDF from our website.
+
 First, download the program, and then double click the ARscape setup.exe. 
 
 **Begin Video**
