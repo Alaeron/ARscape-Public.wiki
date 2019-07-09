@@ -1,3 +1,5 @@
+**Maps and 2D Layout:**
+
 We like the following tools for mapmaking:
 
 [Tiled:](https://www.mapeditor.org/): Great for tiled maps, easy and free.
@@ -9,6 +11,7 @@ We like the following tools for mapmaking:
 [MapTool](https://www.rptools.net/): More advanced and complex mapmaking.
 
 
+**Models:**
 
 We have found that for glTF models, which are our preferred format [sketchfab.com](https://sketchfab.com/feed) is the best location to find assets.
 
