@@ -2,7 +2,7 @@
 
 We like the following tools for mapmaking:
 
-[Tiled:](https://www.mapeditor.org/): Great for tiled maps, easy and free.
+[Tiled:](https://www.mapeditor.org/) Great for tiled maps, easy and free.
 
 [Roll20:](https://roll20.net/) Digital tool suite for "expanding pen-and-paper gameplay".
 
