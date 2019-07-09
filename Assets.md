@@ -1,10 +1,10 @@
 We have found that for glTF models sketchfab.com is the best location to find assets.
 
-For STL files we like yeggi.com (a search engine) and Thingiverse (a repository).
+For STL files we like [yeggi.com](https://www.yeggi.com/) (a search engine) and [Thingiverse](https://www.thingiverse.com/) (a repository).
 
 Please let us know if you have a link or asset package you would like to add by contacting us at arscapesystem@gmail.com or on twitter at @arscapesystem. 
 
-We are currently working on com* piling custom asset packages for the following areas:
+We are currently working on compiling custom asset packages for the following areas:
 
 **Worldbuilding Genres:**
 * Apocalypse/Post-Apocalyptic  
