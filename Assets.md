@@ -32,4 +32,4 @@ We are currently working on compiling custom asset packages for the following ar
 * Yard
 * City planning
 
-_If you would like to promote or share your models/assets please let us know. We credit all community contributions.:_
+_If you would like to promote or share your models/assets please let us know. We credit all community contributions._
