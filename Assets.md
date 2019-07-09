@@ -1,4 +1,4 @@
-We have found that for glTF models sketchfab.com is the best location to find assets.
+We have found that for glTF models[sketchfab.com](https://sketchfab.com/feed) is the best location to find assets.
 
 For STL files we like [yeggi.com](https://www.yeggi.com/) (a search engine) and [Thingiverse](https://www.thingiverse.com/) (a repository).
 
