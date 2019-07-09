@@ -2,9 +2,13 @@ First, download the program, and then double click the ARscape setup.exe.
 
 **Begin Video**
 To begin the video feed, make sure the dropdown under Webcam on the top left of the application window has the correct camera selected. Click the “Start” button underneath it to begin the stream.
+
 **Adjust View**
+
 To adjust the view maximize the application window. Then right click on the image in the video window on the right side to move it around. Use the scroll wheel to zoom in and out. Left click on it to change orientations. You can adjust this at any time.
+
 **Create Object**
+
  To create a new object, you must first type in a name under New Object. For example, “BrickWall”. 
  
 Then select the From Color button and click on the color in the video window on the left that you would like to attach your object to. Pick a thick line if possible to get a good representation of the color. 
@@ -21,7 +25,9 @@ Once you upload your image give it a second to appear.
 If you would like to close off the space from view you can do so by closing the outline of the object with a line or tab of the same color.
  
 You now have your walls!
+
 **Add Floor or Map:**
+
 If you would like to add a floor or map, simply create a new object and select a homogenous base color under the walls (in this case, I will use the white paper the building is drawn on) and upload an image to it. Then set the extrusion slider to 1. 
 
 Upload the image you want for your floor. 
