@@ -6,7 +6,7 @@ Here are some popular applications for the ARscape System:
 * Construction planning
 * Worldbuilding
 * Education
-*Sandbox toy for kids 
+* Sandbox toy for kids 
 
 *Universal board game - ex. Wizards Chess
 
