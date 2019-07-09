@@ -1,0 +1,35 @@
+We have found that for glTF models sketchfab.com is the best location to find assets.
+
+For STL files we like yeggi.com (a search engine) and Thingiverse (a repository).
+
+Please let us know if you have a link or asset package you would like to add by contacting us at arscapesystem@gmail.com or on twitter at @arscapesystem. 
+
+We are currently working on com* piling custom asset packages for the following areas:
+
+**Worldbuilding Genres:**
+* Apocalypse/Post-Apocalyptic  
+* Space
+* Sci-Fi
+* High Fantasy
+* Nature (Rainforest, Desert, Ocean. ect) 
+* Western
+* Historical (Like the American revolution)
+* Steampunk
+* Future Tech
+
+**Spaces:**
+* Workspace (Common design/drafting tools and models, backgrounds, ect)
+* Playspace (Multi-person interactive assets, specifically in gaming, education, and aimed at children)
+
+**Games:**
+* Roleplaying 
+* Tabletop 
+* Classic board games
+
+**Real-life: **
+* Kitchen 
+* Dining room
+* Yard
+* City planning
+
+_If you would like to promote or share your models/assets please let us know. We credit all community contributions.:_
