@@ -2,7 +2,7 @@ We have found that for glTF models, which are our preferred format [sketchfab.co
 
 For STL files we like [yeggi.com](https://www.yeggi.com/) (a search engine) and [Thingiverse](https://www.thingiverse.com/) (a repository).
 
-Please let us know if you have a link or asset package you would like to add by contacting us at arscapesystem@gmail.com or on twitter at @arscapesystem. 
+Please let us know if you have a link or asset package you would like to add by contacting us at arscapesystem@gmail.com or on twitter at [@ARscapesystem](https://twitter.com/arscapesystem). 
 
 We are currently working on compiling custom asset packages for the following areas:
 
