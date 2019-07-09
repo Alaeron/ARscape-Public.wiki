@@ -1,3 +1,9 @@
+We like the following tools for mapmaking:
+[Tiled:](https://www.mapeditor.org/): Great for tiled maps, easy and free.
+[Roll20:](https://roll20.net/) Digital tool suite for "expanding pen-and-paper gameplay".
+[Hexographer](http://www.hexographer.com/): Fast mapmaking with useful sister applications.
+[MapTool](https://www.rptools.net/): More advanced and complex mapmaking.
+
 We have found that for glTF models, which are our preferred format [sketchfab.com](https://sketchfab.com/feed) is the best location to find assets.
 
 For STL files we like [yeggi.com](https://www.yeggi.com/) (a search engine) and [Thingiverse](https://www.thingiverse.com/) (a repository).
