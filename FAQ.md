@@ -2,6 +2,6 @@
 ![](https://imgur.com/9NPUO6p)
 You can check out the how to guides for more information on how to do this.
 
-**Is ARscape free?** Yes! But it is only free for noncommercial use, so if you would like to use it for your business or for events that turn profit you must contact us for to license it. 
+**Is ARscape free?** Yes! But you would like to use it for your business/clients or for events that turn profit you must contact us at arscapesystem@gmail.com
 
 **What can I do with ARscape?** ARscape was created with tabletop gaming (namely Dungeon and Dragons) in mind, but it is by no means limited to that alone. We have had users use ARscape to help visualize kitchen remodels, do landscaping, prototype indie games, and more. A larger [list of applications](https://github.com/Alaeron/ARscape-Public/wiki/Applications-for-ARscape) is available on the Applications page on this wiki. If you have suggestions please feel free to email us at arscapesystem@gmail.com or tweet at us at [@arscapesystem](https://twitter.com/arscapesystem).
