@@ -16,12 +16,12 @@ To adjust the view maximize the application window. Then right click on the imag
 Then select the From Color button and click on the color in the video window on the left that you would like to attach your object to. Pick a thick line if possible to get a good representation of the color. 
 
  You will now see new options appear on the left side. The white extrusion may not match your color very well yet- that is okay. You can use the sliders on the left to adjust until they match adequately. 
- 
-![](https://imgur.com/XLEOSbL)
+
+![](https://i.imgur.com/XLEOSbL.png)
 
 Play around with Hue, Saturation and Lightness Tolerance until you are satisfied with the match. You can also explore the other sliders as well.
 
-![](https://imgur.com/tFo1ohb)
+![](https://i.imgur.com/tFo1ohb.png)
  
 Now raise the extrusion so that the walls are visible. Make sure the view (the right hand window) is adjusted to your liking (by grabbing the image in the right window with your left mouse click).
 Let’s add some texture. Grab a PNG or JPEG image from the web, and upload it using the Choose File button under Texture on the bottom left.
@@ -30,7 +30,7 @@ Once you upload your image give it a second to appear.
  
 If you would like to close off the space from view you can do so by closing the outline of the object with a line or tab of the same color.
  
-![](https://imgur.com/pEgYT5f)
+ ![](https://i.imgur.com/pEgYT5f.png)
 
 You now have your walls!
 
