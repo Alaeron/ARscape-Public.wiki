@@ -15,6 +15,8 @@ We like the following tools for mapmaking:
 
 We have found that for glTF models, which are our preferred format [sketchfab.com](https://sketchfab.com/feed) is the best location to find assets.
 
+![](https://i.imgur.com/3RWKR1v.png)
+
 For STL files we like [yeggi.com](https://www.yeggi.com/) (a search engine) and [Thingiverse](https://www.thingiverse.com/) (a repository).
 
 **Asset Packages:**
