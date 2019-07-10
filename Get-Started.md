@@ -44,7 +44,7 @@ You can upload maps using this method as well, and enter a larger number in the 
  
 Now if we want to add an object to the scene all we have to do is select yet another color and create a third object. For this example I am using a GLTF file from SketchFab. The model name is HoloBoard, created by TooManyDemons at https://sketchfab.com/3d-models/holoboard-0644f1b2450543e2a96d5eae496798b6
 
-![](https://imgur.com/3RWKR1v)
+![](https://i.imgur.com/3RWKR1v.png)
  
 These are the basics of ARscape, but feel free to explore the program further. If you would like to export your scene to an STL file, click the button at the bottom of the left hand panel that says Export STL. 
 
