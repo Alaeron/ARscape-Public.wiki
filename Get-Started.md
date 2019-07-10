@@ -1,4 +1,4 @@
-Note- This is the walkthrough, for the full Getting Started guide (this with images) download the PDF from our website.
+Note- This is the walkthrough, for the full Getting Started guide (this with additional images) download the PDF from our website.
 
 First, download the program, and then double click the ARscape setup.exe. 
 
@@ -17,7 +17,11 @@ Then select the From Color button and click on the color in the video window on 
 
  You will now see new options appear on the left side. The white extrusion may not match your color very well yet- that is okay. You can use the sliders on the left to adjust until they match adequately. 
  
+![](https://imgur.com/XLEOSbL)
+
 Play around with Hue, Saturation and Lightness Tolerance until you are satisfied with the match. You can also explore the other sliders as well.
+
+![](https://imgur.com/tFo1ohb)
  
 Now raise the extrusion so that the walls are visible. Make sure the view (the right hand window) is adjusted to your liking (by grabbing the image in the right window with your left mouse click).
 Let’s add some texture. Grab a PNG or JPEG image from the web, and upload it using the Choose File button under Texture on the bottom left.
@@ -26,6 +30,8 @@ Once you upload your image give it a second to appear.
  
 If you would like to close off the space from view you can do so by closing the outline of the object with a line or tab of the same color.
  
+![](https://imgur.com/pEgYT5f)
+
 You now have your walls!
 
 **Add Floor or Map:**
@@ -37,6 +43,8 @@ Upload the image you want for your floor.
 You can upload maps using this method as well, and enter a larger number in the Scale section under Model to zoom in and out. 
  
 Now if we want to add an object to the scene all we have to do is select yet another color and create a third object. For this example I am using a GLTF file from SketchFab. The model name is HoloBoard, created by TooManyDemons at https://sketchfab.com/3d-models/holoboard-0644f1b2450543e2a96d5eae496798b6
+
+![](https://imgur.com/3RWKR1v)
  
 These are the basics of ARscape, but feel free to explore the program further. If you would like to export your scene to an STL file, click the button at the bottom of the left hand panel that says Export STL. 
 
