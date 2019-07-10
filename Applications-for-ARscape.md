@@ -10,4 +10,7 @@ Here are some popular applications for the ARscape System:
 
 *Universal board game - ex. Wizards Chess
 
+Kitchen Remodel Example:
+![](https://i.imgur.com/aODDhkd.png)
+
 Feel free to suggest more by emailing us at arscapesystem@gmail.com. Since we are constantly updating and improving ARscape, we love feedback for both applications you like using the software for, or applications you would like to see us add features for. 
